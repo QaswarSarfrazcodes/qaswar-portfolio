@@ -32,6 +32,7 @@ const SITE = {
     phrases: [
       'Flutter & Dart Engineer',
       'Mobile AI Systems Architect',
+      'Speech & Voice AI Builder',
       'Supabase & Cloud Builder',
       'CSOFT Systems Mobile Developer'
     ],
@@ -44,7 +45,7 @@ const SITE = {
   /* ── CORE METRICS ── */
   stats: [
     { value: 11,   label: 'Certifications', suffix: ' Verified' },
-    { value: 1,    label: 'Flagship AI App', suffix: ' (Tripline)' },
+    { value: 2,    label: 'Flagship AI Apps', suffix: ' (Tripline & LectureMind)' },
     { value: 7,    label: 'Semester NUML',   suffix: 'th' },
     { value: 2026, label: 'Available',       suffix: ' Worldwide' },
   ],

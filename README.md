@@ -104,9 +104,25 @@ A fully responsive personal portfolio website showcasing my software engineering
 
 🔗 [View Live Site](https://qaswar-portfolio-five.vercel.app/) | 🔗 [View Repository](https://github.com/QaswarSarfrazcodes/qaswar-portfolio)
 
+---
 
+### 🎙️ LectureMind — Voice-First Academic Knowledge Synthesis Engine
+> **Stack:** Flutter 3.24+ · Dart · Riverpod 2.6 · AssemblyAI Universal-3.5 Pro · Groq GPT-OSS-120B · Neumorphic Soft UI · GoRouter · Vector PDF &amp; HTML5 Canvas JPG  
+> **Association:** AssemblyAI Voice Agent Hackathon (Lablab.ai) — Solo Developer &amp; Team Lead
+
+An AI-powered voice intelligence and academic synthesis platform engineered for university scholars and adult lifelong learners (18+). Transforms spoken lectures, seminars, and slide documents into deeply structured notes, vector PDFs, 4-tier visual mind maps (JPG), and Socratic Bloom's taxonomy quizzes in seconds.
+
+- 🎙️ **Streaming Acoustic STT**: AssemblyAI Universal-3.5 Pro streaming WebSocket with domain vocabulary boosting for Pakistani English-Urdu code-switching &amp; STEM terminology.
+- ⚡ **Neural STT Normalizer**: Groq GPT-OSS-120B reasoning pipeline strips speech disfluencies (*"um"*, *"matlab"*, *"yani"*) and refines spoken lectures into polished academic prose.
+- 📑 **Publication-Grade Notes &amp; Styled PDF**: Hierarchical pedagogical notes with 1-click vector PDF study guide export and Listen Notes TTS audio recitation.
+- 🧠 **4-Tier Mind Map &amp; JPG Download**: Subject &rarr; Pillars &rarr; Mechanisms &rarr; Details concept tree with HTML5 Canvas rasterization for instant 1-tap JPG download.
+- 🎯 **Socratic AI Bloom's Taxonomy Quiz**: Rigorous scenario-based analytical questions with Neumorphic dial gauge scoring and spaced misconception explanations.
+- 📄 **Document &amp; Slide Studio**: Text extraction and parsing for lecture slides (.pdf, .txt, .md) to synthesize notes and quizzes directly from documents.
+
+🔗 [View Live Web Demo](https://qaswarsarfrazcodes.github.io/LectureMind/) | 🔗 [View Repository](https://github.com/QaswarSarfrazcodes/LectureMind)
 
 ---
+
 ### 🌍 Tripline — Smart AI-Powered Travel App Ecosystem
 > **Stack:** Flutter · Dart · Supabase & Postgres RLS · Groq Llama 3.3 70B AI · Provider · REST APIs · Flutter Map · Web Dashboard  
 > **Association:** Flagship AI Mobile & Web Ecosystem

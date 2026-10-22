@@ -33,6 +33,7 @@ window.SITE = {
     phrases: [
       'Flutter & Dart Engineer',
       'AI Integration Specialist',
+      'Speech & Voice AI Architect',
       'Supabase & Postgres Builder',
       'Mobile Developer @ CSOFT Systems'
     ],
