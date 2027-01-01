@@ -48,6 +48,11 @@
       ]
     }
   ],
+  "redirects": [
+    { "source": "/certifications.html", "destination": "/skills.html#certificates", "permanent": true },
+    { "source": "/recommendations.html", "destination": "/experience.html#recommendations", "permanent": true },
+    { "source": "/education.html", "destination": "/experience.html#education", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/sitemap.xml", "destination": "/sitemap.xml" },
     { "source": "/robots.txt", "destination": "/robots.txt" }
